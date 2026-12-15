@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.sqlite*
+*.zst
+*.graph
+*.types
+*.tar.gz
+fresh-run/
+Zator_Lean_Explorer.html

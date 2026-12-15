@@ -1,0 +1,13 @@
+{
+  "gaussian_coefficient": 1.806394571137251,
+  "logistic_bound": 1.8137993642342178,
+  "old_threshold": 31.19037033157999,
+  "old_over_logistic": 17.19615242270663,
+  "old_over_gaussian": 17.266643085593135,
+  "grid_tests": 2993,
+  "clipped_tests": 8979,
+  "empirical_laws": 2000,
+  "largest_observed_grid_error_per_delta": 0.691383123361569,
+  "highest_grid_integral_over_one_plus_delta": 1.7993657984869114,
+  "largest_quantile_identity_error": 6.394884621840902e-13
+}

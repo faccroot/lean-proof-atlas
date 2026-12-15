@@ -1,0 +1,157 @@
+{
+  "private_declaration_occurrences": 251252,
+  "public_queries": 1561,
+  "wrapper_count": 43,
+  "occurrences": {
+    "n": 437,
+    "coarse": {
+      "list_hit": 437,
+      "correct": 384,
+      "multi": 53
+    },
+    "pattern": {
+      "list_hit": 437,
+      "correct": 384,
+      "multi": 53
+    },
+    "joint": {
+      "list_hit": 437,
+      "correct": 417,
+      "multi": 20
+    }
+  },
+  "pairs_first": {
+    "n": 416,
+    "coarse": {
+      "list_hit": 416,
+      "correct": 366,
+      "multi": 50
+    },
+    "pattern": {
+      "list_hit": 416,
+      "correct": 366,
+      "multi": 50
+    },
+    "joint": {
+      "list_hit": 416,
+      "correct": 397,
+      "multi": 19
+    }
+  },
+  "target_first": {
+    "n": 325,
+    "coarse": {
+      "list_hit": 325,
+      "correct": 296,
+      "multi": 29
+    },
+    "pattern": {
+      "list_hit": 325,
+      "correct": 296,
+      "multi": 29
+    },
+    "joint": {
+      "list_hit": 325,
+      "correct": 315,
+      "multi": 10
+    }
+  },
+  "opaque_first": {
+    "n": 316,
+    "coarse": {
+      "list_hit": 316,
+      "correct": 287,
+      "multi": 29
+    },
+    "pattern": {
+      "list_hit": 316,
+      "correct": 287,
+      "multi": 29
+    },
+    "joint": {
+      "list_hit": 316,
+      "correct": 306,
+      "multi": 10
+    }
+  },
+  "abc": [
+    {
+      "project": "11",
+      "wrapper": "Statements.AbcInequalityRationalsProved",
+      "public": "AbcInequalityRationals.AbcStatement.naturalRadical",
+      "target": "w351061.w856042",
+      "coarse": [
+        "w351061.w856042"
+      ],
+      "joint": [
+        "w351061.w856042"
+      ],
+      "length": 16,
+      "locations": {
+        "w351061.w856042": "P.M71087"
+      },
+      "pattern": [
+        "w351061.w856042"
+      ]
+    },
+    {
+      "project": "11",
+      "wrapper": "Statements.AbcInequalityRationalsProved",
+      "public": "AbcInequalityRationals.AbcStatement.NaturalInequalityAt",
+      "target": "w351061.w481361",
+      "coarse": [
+        "w351061.w481361"
+      ],
+      "joint": [
+        "w351061.w481361"
+      ],
+      "length": 61,
+      "locations": {
+        "w351061.w481361": "P.M71087"
+      },
+      "pattern": [
+        "w351061.w481361"
+      ]
+    },
+    {
+      "project": "11",
+      "wrapper": "Statements.AbcInequalityRationalsProved",
+      "public": "AbcInequalityRationals.AbcStatement.tower",
+      "target": "w351061.w719260",
+      "coarse": [
+        "w351061.w719260",
+        "w439130.E.v798222.w719260"
+      ],
+      "joint": [
+        "w351061.w719260"
+      ],
+      "length": 24,
+      "locations": {
+        "w351061.w719260": "P.M26075"
+      },
+      "pattern": [
+        "w351061.w719260",
+        "w439130.E.v798222.w719260"
+      ]
+    },
+    {
+      "project": "11",
+      "wrapper": "Statements.AbcInequalityRationalsProved",
+      "public": "AbcInequalityRationals.AbcStatement.AbcInequality",
+      "target": "w351061.w773498",
+      "coarse": [
+        "w351061.w773498"
+      ],
+      "joint": [
+        "w351061.w773498"
+      ],
+      "length": 31,
+      "locations": {
+        "w351061.w773498": "P.M23522"
+      },
+      "pattern": [
+        "w351061.w773498"
+      ]
+    }
+  ]
+}

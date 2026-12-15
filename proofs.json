@@ -1,0 +1,1181 @@
+{
+  "title": "Alpöge, Anonymous and Claude · Lean proof index",
+  "as_of": "2026-12-14",
+  "index": "https://math.mit.edu/~drew/alpoge-anon-claude/",
+  "source": "https://math.mit.edu/~drew/alpoge-anon-claude/source/index.html",
+  "source_sha256_manifest": "https://math.mit.edu/~drew/alpoge-anon-claude/source/tarballs.sha256",
+  "statement_bridges": "https://math.mit.edu/~drew/alpoge-anon-claude/bridges/index.html",
+  "lean": "4.34.1",
+  "mathlib": "d13f23b7",
+  "scope": "The verification fields report MIT results. All 56 solution URLs were matched to project-page links. Only the two flagged exports were downloaded, hash-checked and parsed by our decoder. The SHA-256 for a solution covers the uncompressed NDJSON. Archive hashes cover the compressed files. This index contains links, not proof bytes.",
+  "counts": {
+    "published_statements": 41,
+    "projects": 15,
+    "solution_exports": 56,
+    "theorem_bindings": 59,
+    "source_archives": 14
+  },
+  "sorted_solution_urls_sha256_with_final_newline": "dcf3b63c26415859a016161868ba92b17c394182fd3b4062e8617d6b62e1e59f",
+  "source_archives": [
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part10of14.tar.gz",
+      "sha256": "2806b4b5ab3f7917e134ec6f0e3a9e38f3cd87bc96474a455afed7efe46a40bc"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part11of14.tar.gz",
+      "sha256": "d2cef27a4339fd50c92153af5da89cd0a80a2a4b7ee61324eca3b7dd3fbc1d62"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part12of14.tar.gz",
+      "sha256": "824760f2607481c851d00aa8c5c52718ac53d715400694bda23120e6219d9334"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part13of14.tar.gz",
+      "sha256": "5ceffdf3e88272b03279575cdaa49d3f1ca27f0e8f9e2b16728a29fc29d44082"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part14of14.tar.gz",
+      "sha256": "9b63fb31bda2ae4f7b75dc930bd2264aeda842e34a2d6317429a74ce0baec8d8"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part1of14.tar.gz",
+      "sha256": "da4b01cfbdbbf320fd141933a33f5334154f95b62f0b72a9c8f19d246fbb6180"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part2of14.tar.gz",
+      "sha256": "a21c642f909036f3fac05939bd00107906876ef12da9418b71fd67f7151eebbf"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part3of14.tar.gz",
+      "sha256": "4ce776c7c7aa7874e4425d5743c053ffdbe333d9acdfe96e3aad317213ca82ac"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part4of14.tar.gz",
+      "sha256": "2643141a539f1c9f9d21b97081d998a94dd85813c9edccdcc083c35690f131ef"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part5of14.tar.gz",
+      "sha256": "4babb6295a00d8ff4cfefddf096520d65634ef1d2355ed2f6ebe92f8b182b61a"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part6of14.tar.gz",
+      "sha256": "a815d8d127bf509d214a280e3ea23ef8b2837ab097872fd6442f25d440bde2cb"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part7of14.tar.gz",
+      "sha256": "cc06dc1c962f630d2ba1e245543e52f4e15fc0015298c1797317c3977b692ea5"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part8of14.tar.gz",
+      "sha256": "0cd3c09281effb05278b92b1b5ba99eac6683aa2649873fc8d4794abb8aabc2a"
+    },
+    {
+      "url": "https://math.mit.edu/~drew/alpoge-anon-claude/source/Arithmetic_part9of14.tar.gz",
+      "sha256": "2b7d50fa5566b997136edb1049bc09c027391863e7e8e3134dc9ff9fe72cd6db"
+    }
+  ],
+  "statements": {
+    "AbcInequalityFields": [
+      {
+        "project": "project-13",
+        "module": "Statements.AbcInequalityFieldsProved",
+        "bindings": [
+          {
+            "theorem": "w490576.w765667",
+            "proves": "AbcInequalityFields.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-13/index.html#AbcInequalityFieldsProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-13/AbcInequalityFieldsProved.solution.ndjson.zst",
+        "uncompressed_MB": 3005,
+        "uncompressed_sha256": "c9fc3e0c19eb3a9f962b886ef748be8f2022da2add65e78586f05ce7839048a3",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "AbcInequalityRationals": [
+      {
+        "project": "project-11",
+        "module": "Statements.AbcInequalityRationalsProved",
+        "bindings": [
+          {
+            "theorem": "w072955.w765667",
+            "proves": "AbcInequalityRationals.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#AbcInequalityRationalsProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-11/AbcInequalityRationalsProved.solution.ndjson.zst",
+        "uncompressed_MB": 2007,
+        "uncompressed_sha256": "ff171433d3f76546656ddf368168fb4e3dfb924f64850b4b9a9d4ae53bb7b24d",
+        "parsed_locally_in_previous_experiment": true,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "AbcInequalityRelative": [
+      {
+        "project": "project-02",
+        "module": "Statements.AbcInequalityRelativeProvedB",
+        "bindings": [
+          {
+            "theorem": "w079092.w765667",
+            "proves": "AbcInequalityRelative.AllDegrees"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-02/index.html#AbcInequalityRelativeProvedB",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-02/AbcInequalityRelativeProvedB.solution.ndjson.zst",
+        "uncompressed_MB": 2540,
+        "uncompressed_sha256": "3ac1a62871d8232deffee4b64c8d7d5ac1c2c154fc256963152b309362ef0488",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      },
+      {
+        "project": "project-13",
+        "module": "Statements.AbcInequalityRelativeProvedA",
+        "bindings": [
+          {
+            "theorem": "w001493.w765667",
+            "proves": "AbcInequalityRelative.RelativeForm"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-13/index.html#AbcInequalityRelativeProvedA",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-13/AbcInequalityRelativeProvedA.solution.ndjson.zst",
+        "uncompressed_MB": 2797,
+        "uncompressed_sha256": "aad2b483a58265e1e5ee835c3698303e898ee2b411ec038399224d1f59b585e4",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "ArtinHolomorphy": [
+      {
+        "project": "project-zeros",
+        "module": "Statements.ArtinHolomorphyProved",
+        "bindings": [
+          {
+            "theorem": "w897157",
+            "proves": "ArtinHolomorphy.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/index.html#ArtinHolomorphyProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-zeros/ArtinHolomorphyProved.solution.ndjson.zst",
+        "uncompressed_MB": 4688,
+        "uncompressed_sha256": "e91ee92c692e22e1a606dcd91992f522d04cec8d6a36ef5b9c7039b4c5c0f591",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "BogomolovMiyaokaYau": [
+      {
+        "project": "project-02",
+        "module": "Statements.BogomolovMiyaokaYauProved",
+        "bindings": [
+          {
+            "theorem": "w954115.w765667",
+            "proves": "BogomolovMiyaokaYau.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-02/index.html#BogomolovMiyaokaYauProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-02/BogomolovMiyaokaYauProved.solution.ndjson.zst",
+        "uncompressed_MB": 4678,
+        "uncompressed_sha256": "a4e86c92968c8dbe63be2cba7fd3bfd27cd22ef060063fdb5e7e722fb3ea0885",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "BombieriLangConjecture": [
+      {
+        "project": "project-01",
+        "module": "Statements.BombieriLangConjectureProvedB",
+        "bindings": [
+          {
+            "theorem": "w692440.w765667",
+            "proves": "BombieriLangConjecture.LangVojtaFiniteness"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-01/index.html#BombieriLangConjectureProvedB",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-01/BombieriLangConjectureProvedB.solution.ndjson.zst",
+        "uncompressed_MB": 3047,
+        "uncompressed_sha256": "7e984ee312d119cdcc17408d9028caf47ccb288e44253a8d399708770dacc420",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      },
+      {
+        "project": "project-05",
+        "module": "Statements.BombieriLangConjectureProvedA",
+        "bindings": [
+          {
+            "theorem": "w453711.w765667",
+            "proves": "BombieriLangConjecture.BombieriLangBound"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-05/index.html#BombieriLangConjectureProvedA",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-05/BombieriLangConjectureProvedA.solution.ndjson.zst",
+        "uncompressed_MB": 2678,
+        "uncompressed_sha256": "2038f0f2c27c9019e5d001ccc1a664fa140ec093274756244c95556419296a7a",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "BombieriLangHeights": [
+      {
+        "project": "project-04",
+        "module": "Statements.BombieriLangHeightsProvedA",
+        "bindings": [
+          {
+            "theorem": "w623813.w765667",
+            "proves": "BombieriLangHeights.FromEquations"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-04/index.html#BombieriLangHeightsProvedA",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-04/BombieriLangHeightsProvedA.solution.ndjson.zst",
+        "uncompressed_MB": 4252,
+        "uncompressed_sha256": "ed985384615c95ef084a3f057d7b3508f09b72b77e175028fd9e2949e23b2fe7",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      },
+      {
+        "project": "project-05",
+        "module": "Statements.BombieriLangHeightsProvedC",
+        "bindings": [
+          {
+            "theorem": "w193599.w765667",
+            "proves": "BombieriLangHeights.WithForms"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-05/index.html#BombieriLangHeightsProvedC",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-05/BombieriLangHeightsProvedC.solution.ndjson.zst",
+        "uncompressed_MB": 2676,
+        "uncompressed_sha256": "01ed423183e0ac7ee1e0dcbe59b825486c3c4b7d3b08dc04fe988f3027c87d49",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      },
+      {
+        "project": "project-09",
+        "module": "Statements.BombieriLangHeightsProvedD",
+        "bindings": [
+          {
+            "theorem": "w349047.w765667",
+            "proves": "BombieriLangHeights.ExplicitlyComputed"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-09/index.html#BombieriLangHeightsProvedD",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-09/BombieriLangHeightsProvedD.solution.ndjson.zst",
+        "uncompressed_MB": 3124,
+        "uncompressed_sha256": "32283f2f036c4d20bc27d1ec4dc99368a725f46bf96c84d1de451bb497e9fb85",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "BombieriLangHypersurface": [
+      {
+        "project": "project-04",
+        "module": "Statements.BombieriLangHypersurfaceProved",
+        "bindings": [
+          {
+            "theorem": "w702949.w765667",
+            "proves": "BombieriLangHypersurface.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-04/index.html#BombieriLangHypersurfaceProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-04/BombieriLangHypersurfaceProved.solution.ndjson.zst",
+        "uncompressed_MB": 3908,
+        "uncompressed_sha256": "f6847ea338cc49fb00761725df77d2b97873269dc1f60942f32e2d67db975842",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "ClassGroupsAndFields": [
+      {
+        "project": "project-11",
+        "module": "Statements.ClassGroupsAndFieldsProved",
+        "bindings": [
+          {
+            "theorem": "w193900.w765667",
+            "proves": "ClassGroupsAndFields.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#ClassGroupsAndFieldsProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-11/ClassGroupsAndFieldsProved.solution.ndjson.zst",
+        "uncompressed_MB": 2511,
+        "uncompressed_sha256": "cecd21ffc2ebc73ba42364bbd2c89823c972f794a545302792743b06c01f0468",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "DedekindConjecture": [
+      {
+        "project": "project-zeros",
+        "module": "Statements.DedekindConjectureProvedC",
+        "bindings": [
+          {
+            "theorem": "w257247.w765667",
+            "proves": "DedekindConjecture.Quotient"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/index.html#DedekindConjectureProvedC",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-zeros/DedekindConjectureProvedC.solution.ndjson.zst",
+        "uncompressed_MB": 4689,
+        "uncompressed_sha256": "2520dc4984f969f8fdeca19b6c4407db84acbe9babd8c4995820df89d81601f0",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      },
+      {
+        "project": "project-zeros",
+        "module": "Statements.DedekindConjectureProvedE",
+        "bindings": [
+          {
+            "theorem": "w638770.w765667",
+            "proves": "DedekindConjecture.Compositum"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/index.html#DedekindConjectureProvedE",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-zeros/DedekindConjectureProvedE.solution.ndjson.zst",
+        "uncompressed_MB": 4702,
+        "uncompressed_sha256": "b84b9bd861a8ded74e15b489879596dbf1c4471268e98126ed8fb8edb211f62a",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "EffectiveFaltings": [
+      {
+        "project": "project-02",
+        "module": "Statements.EffectiveFaltingsProved",
+        "bindings": [
+          {
+            "theorem": "w490576.w765667",
+            "proves": "EffectiveFaltings.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-02/index.html#EffectiveFaltingsProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-02/EffectiveFaltingsProved.solution.ndjson.zst",
+        "uncompressed_MB": 2684,
+        "uncompressed_sha256": "b2110df6af97f1b8355d99455be1856b64908692ff1cbb4ab32dea7323ff1fd3",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "EffectiveFaltingsCosets": [
+      {
+        "project": "project-05",
+        "module": "Statements.EffectiveFaltingsCosetsProved",
+        "bindings": [
+          {
+            "theorem": "w601852.w314313",
+            "proves": "EffectiveFaltingsCosets.AckermannBounds"
+          },
+          {
+            "theorem": "w601852.w754360",
+            "proves": "EffectiveFaltingsCosets.CutOutInWeight"
+          },
+          {
+            "theorem": "w601852.w765667",
+            "proves": "EffectiveFaltingsCosets.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-05/index.html#EffectiveFaltingsCosetsProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-05/EffectiveFaltingsCosetsProved.solution.ndjson.zst",
+        "uncompressed_MB": 2778,
+        "uncompressed_sha256": "1c39076e5e6ed2c121718c446382088adcc0c54216b06ea2acff3adce83894d5",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "EffectiveMordell": [
+      {
+        "project": "project-03",
+        "module": "Statements.EffectiveMordellProved",
+        "bindings": [
+          {
+            "theorem": "w739354.w765667",
+            "proves": "EffectiveMordell.Statement"
+          },
+          {
+            "theorem": "w739354.row",
+            "proves": "EffectiveMordell.JointStatement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#EffectiveMordellProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/EffectiveMordellProved.solution.ndjson.zst",
+        "uncompressed_MB": 2765,
+        "uncompressed_sha256": "10f4be2798eb12a1939f9d185bce245487640894b0983c4562c213988fe0444a",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "EffectiveMordellSharp": [
+      {
+        "project": "project-03",
+        "module": "Statements.EffectiveMordellSharpProvedA",
+        "bindings": [
+          {
+            "theorem": "w281325.w765667",
+            "proves": "EffectiveMordellSharp.Special"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#EffectiveMordellSharpProvedA",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/EffectiveMordellSharpProvedA.solution.ndjson.zst",
+        "uncompressed_MB": 2262,
+        "uncompressed_sha256": "beab85d82e59031ed3495594a5b6b8e5c015a2c75d1960ac738ef21486a8bf9d",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      },
+      {
+        "project": "project-06",
+        "module": "Statements.EffectiveMordellSharpProvedB",
+        "bindings": [
+          {
+            "theorem": "w638209.w765667",
+            "proves": "EffectiveMordellSharp.AllDegrees"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-06/index.html#EffectiveMordellSharpProvedB",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-06/EffectiveMordellSharpProvedB.solution.ndjson.zst",
+        "uncompressed_MB": 2912,
+        "uncompressed_sha256": "629d157ae9dd8bd37439a88fa56d4f0f7f87dab14ae4cb28ba17a97e40dd4b0a",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "EffectiveRidout": [
+      {
+        "project": "project-03",
+        "module": "Statements.EffectiveRidoutProved",
+        "bindings": [
+          {
+            "theorem": "w893560.w765667",
+            "proves": "EffectiveRidout.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#EffectiveRidoutProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/EffectiveRidoutProved.solution.ndjson.zst",
+        "uncompressed_MB": 2177,
+        "uncompressed_sha256": "0b834acad5c8850fd4fce57abc448131cd0aea0656e5ef4831007a4abb20541c",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "EffectiveRoth": [
+      {
+        "project": "project-11",
+        "module": "Statements.EffectiveRothProved",
+        "bindings": [
+          {
+            "theorem": "w310549.w765667",
+            "proves": "EffectiveRoth.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#EffectiveRothProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-11/EffectiveRothProved.solution.ndjson.zst",
+        "uncompressed_MB": 2010,
+        "uncompressed_sha256": "8f6457b4618b5fa0e899dff3e7f6b7525306bca991c72dc5439ab1883a782f82",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "EffectiveShafarevich": [
+      {
+        "project": "project-02",
+        "module": "Statements.EffectiveShafarevichProved",
+        "bindings": [
+          {
+            "theorem": "w729630.w765667",
+            "proves": "EffectiveShafarevich.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-02/index.html#EffectiveShafarevichProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-02/EffectiveShafarevichProved.solution.ndjson.zst",
+        "uncompressed_MB": 2715,
+        "uncompressed_sha256": "321568746e612a21b5c7bee4f1bc765fea164c3d9aabc7b8106cb08e59e4b462",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "EffectiveSubspace": [
+      {
+        "project": "project-11",
+        "module": "Statements.EffectiveSubspaceProved",
+        "bindings": [
+          {
+            "theorem": "w546447.w765667",
+            "proves": "EffectiveSubspace.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#EffectiveSubspaceProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-11/EffectiveSubspaceProved.solution.ndjson.zst",
+        "uncompressed_MB": 2174,
+        "uncompressed_sha256": "39d9ffb04228249d6854a7ab5012ef4d5548d384713fc163a0f6da5fabe1ad5f",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "ErdosSzemeredi": [
+      {
+        "project": "project-03",
+        "module": "Statements.ErdosSzemerediProved",
+        "bindings": [
+          {
+            "theorem": "w574923.w765667",
+            "proves": "ErdosSzemeredi.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#ErdosSzemerediProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/ErdosSzemerediProved.solution.ndjson.zst",
+        "uncompressed_MB": 2935,
+        "uncompressed_sha256": "f0f13e553250d098ac2273895975f7e88b26810154bd5da6810689cc864b763e",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "ExtendedRiemannHypothesis": [
+      {
+        "project": "project-zeros",
+        "module": "Statements.ExtendedRiemannHypothesisProvedB",
+        "bindings": [
+          {
+            "theorem": "w493061.w765667",
+            "proves": "ExtendedRiemannHypothesis.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/index.html#ExtendedRiemannHypothesisProvedB",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-zeros/ExtendedRiemannHypothesisProvedB.solution.ndjson.zst",
+        "uncompressed_MB": 2682,
+        "uncompressed_sha256": "80629ca378de3b63431d9389963e94ec3d02d6961e0f14ce0c086116c596857e",
+        "parsed_locally_in_previous_experiment": true,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "FourTermEquation": [
+      {
+        "project": "project-12",
+        "module": "Statements.FourTermEquationProvedA",
+        "bindings": [
+          {
+            "theorem": "w532850.w765667",
+            "proves": "FourTermEquation.Bound"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-12/index.html#FourTermEquationProvedA",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-12/FourTermEquationProvedA.solution.ndjson.zst",
+        "uncompressed_MB": 3683,
+        "uncompressed_sha256": "8c1aa50cc21168b93e75dfd04c3992568fd6355a9191afb62f1bdcf730143fd2",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "FueterPolyaConjecture": [
+      {
+        "project": "project-05",
+        "module": "Statements.FueterPolyaConjectureProvedB",
+        "bindings": [
+          {
+            "theorem": "w484705.w765667",
+            "proves": "FueterPolyaConjecture.RationalCase"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-05/index.html#FueterPolyaConjectureProvedB",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-05/FueterPolyaConjectureProvedB.solution.ndjson.zst",
+        "uncompressed_MB": 3060,
+        "uncompressed_sha256": "10d06be19e2bbd52ab16e39802654f1a7690a9f48af652ae3880f1e205849166",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      },
+      {
+        "project": "project-07",
+        "module": "Statements.FueterPolyaConjectureProvedA",
+        "bindings": [
+          {
+            "theorem": "w966573.w765667",
+            "proves": "FueterPolyaConjecture.IntegerStatement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-07/index.html#FueterPolyaConjectureProvedA",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-07/FueterPolyaConjectureProvedA.solution.ndjson.zst",
+        "uncompressed_MB": 2913,
+        "uncompressed_sha256": "ebe185a94b473f8a946515538a4bda7094563793a3047bd69cbb6852bbe90cbc",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "FueterPolyaExplicit": [
+      {
+        "project": "project-03",
+        "module": "Statements.FueterPolyaExplicitProved",
+        "bindings": [
+          {
+            "theorem": "w223513.w765667",
+            "proves": "FueterPolyaExplicit.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#FueterPolyaExplicitProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/FueterPolyaExplicitProved.solution.ndjson.zst",
+        "uncompressed_MB": 2271,
+        "uncompressed_sha256": "1624604c87ca6a08e3564499c965aed076f462964c4a9829a50db82152319e0e",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "HeightConjecture": [
+      {
+        "project": "project-03",
+        "module": "Statements.HeightConjectureProved",
+        "bindings": [
+          {
+            "theorem": "w390513.w765667",
+            "proves": "HeightConjecture.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#HeightConjectureProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/HeightConjectureProved.solution.ndjson.zst",
+        "uncompressed_MB": 4713,
+        "uncompressed_sha256": "0ed9c20beb5472595e8d18b1e6f07f381a359a47e82ea00a7a3c128e25706114",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "LangSilvermanConjecture": [
+      {
+        "project": "project-01",
+        "module": "Statements.LangSilvermanConjectureProved",
+        "bindings": [
+          {
+            "theorem": "w189314.w765667",
+            "proves": "LangSilvermanConjecture.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-01/index.html#LangSilvermanConjectureProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-01/LangSilvermanConjectureProved.solution.ndjson.zst",
+        "uncompressed_MB": 5835,
+        "uncompressed_sha256": "da4d91674616b7150b8a3c76784431cede042af6f1452a075d1f6dd1b7fdac39",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "MordellPlaneCurves": [
+      {
+        "project": "project-11",
+        "module": "Statements.MordellPlaneCurvesProved",
+        "bindings": [
+          {
+            "theorem": "w363960.w765667",
+            "proves": "MordellPlaneCurves.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#MordellPlaneCurvesProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-11/MordellPlaneCurvesProved.solution.ndjson.zst",
+        "uncompressed_MB": 2318,
+        "uncompressed_sha256": "e4859222e619fa6e35a748cd19c390c94eea94b0b4621c43afbd5bc103ea8f75",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "PolynomialValues": [
+      {
+        "project": "project-07",
+        "module": "Statements.PolynomialValuesProvedA",
+        "bindings": [
+          {
+            "theorem": "w364194.w765667",
+            "proves": "PolynomialValues.FewValues"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-07/index.html#PolynomialValuesProvedA",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-07/PolynomialValuesProvedA.solution.ndjson.zst",
+        "uncompressed_MB": 2913,
+        "uncompressed_sha256": "47b3a4bef325de28c47ebb601a42e1e638748602037a9469d8553a06124fff84",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      },
+      {
+        "project": "project-07",
+        "module": "Statements.PolynomialValuesProvedB",
+        "bindings": [
+          {
+            "theorem": "w338165.w765667",
+            "proves": "PolynomialValues.Sectors"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-07/index.html#PolynomialValuesProvedB",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-07/PolynomialValuesProvedB.solution.ndjson.zst",
+        "uncompressed_MB": 2925,
+        "uncompressed_sha256": "eef42e6c1a2d69ff288bcd272aa488b30731994e122009b149fb8dfcd9ad1c83",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "SerreUniformityQuestion": [
+      {
+        "project": "project-04",
+        "module": "Statements.SerreUniformityQuestionProvedWB",
+        "bindings": [
+          {
+            "theorem": "w764040.w765667",
+            "proves": "SerreUniformityQuestion.StrongUniformity"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-04/index.html#SerreUniformityQuestionProvedWB",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-04/SerreUniformityQuestionProvedWB.solution.ndjson.zst",
+        "uncompressed_MB": 3237,
+        "uncompressed_sha256": "8ea096eabceeac4d4e00aa9ae2bc7ff4a31c56a9606bc97fc02692052d8bdaef",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      },
+      {
+        "project": "project-06",
+        "module": "Statements.SerreUniformityQuestionProvedWA",
+        "bindings": [
+          {
+            "theorem": "w081103.w765667",
+            "proves": "SerreUniformityQuestion.LargeImageAbove (2 ^ 2 ^ 2 ^ 20)"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-06/index.html#SerreUniformityQuestionProvedWA",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-06/SerreUniformityQuestionProvedWA.solution.ndjson.zst",
+        "uncompressed_MB": 3021,
+        "uncompressed_sha256": "a699fbf5adfd06368b487031c1ef711be230182dcfcb3a02f7fe95a2f0fee683",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      },
+      {
+        "project": "project-07",
+        "module": "Statements.SerreUniformityQuestionProvedWD",
+        "bindings": [
+          {
+            "theorem": "w041520.w765667",
+            "proves": "SerreUniformityQuestion.SerreUniformityRatAbove (2 ^ 2 ^ 161)"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-07/index.html#SerreUniformityQuestionProvedWD",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-07/SerreUniformityQuestionProvedWD.solution.ndjson.zst",
+        "uncompressed_MB": 2749,
+        "uncompressed_sha256": "e184bf4041721ab664e08aa6dbc9e8c8bbaf964158f81a170e63018d931b294f",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      },
+      {
+        "project": "project-08",
+        "module": "Statements.SerreUniformityQuestionProvedWC",
+        "bindings": [
+          {
+            "theorem": "w245239.w765667",
+            "proves": "SerreUniformityQuestion.SerreUniformity"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-08/index.html#SerreUniformityQuestionProvedWC",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-08/SerreUniformityQuestionProvedWC.solution.ndjson.zst",
+        "uncompressed_MB": 3073,
+        "uncompressed_sha256": "e8eaf8e1a14569d66f0575803e6a7c772f60d6131a8c4527124ad080ec698f26",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "ShafarevichVarieties": [
+      {
+        "project": "project-01",
+        "module": "Statements.ShafarevichVarietiesProvedA",
+        "bindings": [
+          {
+            "theorem": "w190838.w765667",
+            "proves": "ShafarevichVarieties.Hypersurfaces"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-01/index.html#ShafarevichVarietiesProvedA",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-01/ShafarevichVarietiesProvedA.solution.ndjson.zst",
+        "uncompressed_MB": 4089,
+        "uncompressed_sha256": "3bbe48248e07caffbd9ab053edf37fdeba19ed7325fc39cc901a6979b8f1d9df",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      },
+      {
+        "project": "project-01",
+        "module": "Statements.ShafarevichVarietiesProvedB",
+        "bindings": [
+          {
+            "theorem": "w836680.w765667",
+            "proves": "ShafarevichVarieties.Varieties"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-01/index.html#ShafarevichVarietiesProvedB",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-01/ShafarevichVarietiesProvedB.solution.ndjson.zst",
+        "uncompressed_MB": 5021,
+        "uncompressed_sha256": "96e650f05a71fe4e13a6f4fd002a7db2a2958f806ace33ef9cba2ec98b82be14",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "SharpMordellConjecture": [
+      {
+        "project": "project-02",
+        "module": "Statements.SharpMordellConjectureProved",
+        "bindings": [
+          {
+            "theorem": "w256726.w765667",
+            "proves": "SharpMordellConjecture.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-02/index.html#SharpMordellConjectureProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-02/SharpMordellConjectureProved.solution.ndjson.zst",
+        "uncompressed_MB": 5540,
+        "uncompressed_sha256": "57529ca7335cc9ea3d81a2f8779a103e8d82cb859eec93aabdb2f3e8c84710e5",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "SkolemPositivity": [
+      {
+        "project": "project-03",
+        "module": "Statements.SkolemPositivityProved",
+        "bindings": [
+          {
+            "theorem": "w888854.w765667",
+            "proves": "SkolemPositivity.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemPositivityProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/SkolemPositivityProved.solution.ndjson.zst",
+        "uncompressed_MB": 2283,
+        "uncompressed_sha256": "943c8e294fd553b6649afee54671fb1554709c922cd3a60714d065a219c92ceb",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "SkolemProblem": [
+      {
+        "project": "project-03",
+        "module": "Statements.SkolemProblemProved",
+        "bindings": [
+          {
+            "theorem": "w106464.w765667",
+            "proves": "SkolemProblem.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/SkolemProblemProved.solution.ndjson.zst",
+        "uncompressed_MB": 2380,
+        "uncompressed_sha256": "a483b1c61650f8a04767e9d353f0fe23237616cce06c6ffb84b160ee1e4bf5d6",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "SzpiroConjecture": [
+      {
+        "project": "project-05",
+        "module": "Statements.SzpiroConjectureProvedA",
+        "bindings": [
+          {
+            "theorem": "w307933.w765667",
+            "proves": "SzpiroConjecture.OverField ∧ SzpiroConjecture.ConstantComputable"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-05/index.html#SzpiroConjectureProvedA",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-05/SzpiroConjectureProvedA.solution.ndjson.zst",
+        "uncompressed_MB": 2278,
+        "uncompressed_sha256": "5518031d8ad7fef7c88094eabda1278373706a651358fe12b2e02f9a24d609a7",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      },
+      {
+        "project": "project-10",
+        "module": "Statements.SzpiroConjectureProvedB",
+        "bindings": [
+          {
+            "theorem": "w266767.w765667",
+            "proves": "SzpiroConjecture.OverRationals"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-10/index.html#SzpiroConjectureProvedB",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-10/SzpiroConjectureProvedB.solution.ndjson.zst",
+        "uncompressed_MB": 2209,
+        "uncompressed_sha256": "9eaf59c14ad79ec977b3321fd6eb1b0482b3bc2af35fcb1ca92b5958d5d01420",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "SzpiroConjectureSharp": [
+      {
+        "project": "project-01",
+        "module": "Statements.SzpiroConjectureSharpProvedF",
+        "bindings": [
+          {
+            "theorem": "w791800.w765667",
+            "proves": "SzpiroConjectureSharp.OverField"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-01/index.html#SzpiroConjectureSharpProvedF",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-01/SzpiroConjectureSharpProvedF.solution.ndjson.zst",
+        "uncompressed_MB": 2897,
+        "uncompressed_sha256": "870ec695a0ab6271a7e5430ac83bfbe547164b45a34eeaece456c5a02d13357b",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      },
+      {
+        "project": "project-10",
+        "module": "Statements.SzpiroConjectureSharpProvedQ",
+        "bindings": [
+          {
+            "theorem": "w345333.w765667",
+            "proves": "SzpiroConjectureSharp.OverRationals"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-10/index.html#SzpiroConjectureSharpProvedQ",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-10/SzpiroConjectureSharpProvedQ.solution.ndjson.zst",
+        "uncompressed_MB": 2209,
+        "uncompressed_sha256": "e2cc5dfed9658c9031e5ff33929b29c76fa8f113205f897579eaf432a10bd73d",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "TorsionConjecture": [
+      {
+        "project": "project-01",
+        "module": "Statements.TorsionConjectureProved",
+        "bindings": [
+          {
+            "theorem": "w200431.w765667",
+            "proves": "TorsionConjecture.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-01/index.html#TorsionConjectureProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-01/TorsionConjectureProved.solution.ndjson.zst",
+        "uncompressed_MB": 4015,
+        "uncompressed_sha256": "e32d719203446a90ffc85740b35937912ad2a3e2474d136d67d084e15d9746a4",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "UniformBombieriLang": [
+      {
+        "project": "project-04",
+        "module": "Statements.UniformBombieriLangProved",
+        "bindings": [
+          {
+            "theorem": "w823025.w765667",
+            "proves": "UniformBombieriLang.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-04/index.html#UniformBombieriLangProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-04/UniformBombieriLangProved.solution.ndjson.zst",
+        "uncompressed_MB": 3876,
+        "uncompressed_sha256": "9de58dc8d3c587aebab882f08f27cbbdc85a3a899240f0cc8b5e523cc449b587",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "UniformMordellCount": [
+      {
+        "project": "project-08",
+        "module": "Statements.UniformMordellCountProved",
+        "bindings": [
+          {
+            "theorem": "w958279.w765667",
+            "proves": "UniformMordellCount.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-08/index.html#UniformMordellCountProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-08/UniformMordellCountProved.solution.ndjson.zst",
+        "uncompressed_MB": 3122,
+        "uncompressed_sha256": "6e3e303fa605365625a583c843f0065e98b545651d8be16e44c0b095662eb878",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "UniformMordellCountSharp": [
+      {
+        "project": "project-03",
+        "module": "Statements.UniformMordellCountSharpProvedC",
+        "bindings": [
+          {
+            "theorem": "w767795.w765667",
+            "proves": "UniformMordellCountSharp.Count"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#UniformMordellCountSharpProvedC",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/UniformMordellCountSharpProvedC.solution.ndjson.zst",
+        "uncompressed_MB": 3574,
+        "uncompressed_sha256": "e85998ebc19e326822954ec7d65330923aa516c7739ae851988e00aac30cf8ce",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      },
+      {
+        "project": "project-08",
+        "module": "Statements.UniformMordellCountSharpProvedM",
+        "bindings": [
+          {
+            "theorem": "w138221.w765667",
+            "proves": "UniformMordellCountSharp.Model"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-08/index.html#UniformMordellCountSharpProvedM",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-08/UniformMordellCountSharpProvedM.solution.ndjson.zst",
+        "uncompressed_MB": 2987,
+        "uncompressed_sha256": "66dc9bffc156121799d43964fe0ac45e773cb93b4256a1fcb60410a70f8e504f",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "VojtaConjecture": [
+      {
+        "project": "project-06",
+        "module": "Statements.VojtaConjectureProved",
+        "bindings": [
+          {
+            "theorem": "w946862.w765667",
+            "proves": "VojtaConjecture.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-06/index.html#VojtaConjectureProved",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-06/VojtaConjectureProved.solution.ndjson.zst",
+        "uncompressed_MB": 3524,
+        "uncompressed_sha256": "4ba8fa4e44211345d22cad873fa0b2ec4328d834f0dd2a9702a03e646c8c1eeb",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": true
+      }
+    ],
+    "ZilberPinkConjecture": [
+      {
+        "project": "project-zilber-pink",
+        "module": "Statements.ZilberPinkConjectureProvedC",
+        "bindings": [
+          {
+            "theorem": "w078528.w765667",
+            "proves": "ZilberPinkConjecture.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-zilber-pink/index.html#ZilberPinkConjectureProvedC",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-zilber-pink/ZilberPinkConjectureProvedC.solution.ndjson.zst",
+        "uncompressed_MB": 9993,
+        "uncompressed_sha256": "1f60570e8307fdd844450895bbe749957e7890746ffe5e65136b48ada5f7c9cc",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ],
+    "ZilberPinkHeights": [
+      {
+        "project": "project-zilber-pink",
+        "module": "Statements.ZilberPinkHeightsProvedC",
+        "bindings": [
+          {
+            "theorem": "w225141.w765667",
+            "proves": "ZilberPinkHeights.Statement"
+          }
+        ],
+        "verification": "https://math.mit.edu/~drew/alpoge-anon-claude/project-zilber-pink/index.html#ZilberPinkHeightsProvedC",
+        "solution": "https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-zilber-pink/ZilberPinkHeightsProvedC.solution.ndjson.zst",
+        "uncompressed_MB": 9884,
+        "uncompressed_sha256": "0d4939cdca70f18e9921f2b7e6f532edb74a404e46aade6c28c63dd920f7ce04",
+        "parsed_locally_in_previous_experiment": false,
+        "MIT_default_kernel_pass": true,
+        "MIT_paranoid_kernel_pass": true,
+        "MIT_checker_limit_reported": false
+      }
+    ]
+  }
+}

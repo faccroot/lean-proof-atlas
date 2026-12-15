@@ -1,0 +1,10 @@
+{
+  "export": "project-zeros/ExtendedRiemannHypothesisProvedB",
+  "root": "w493061.w765667",
+  "compressed_sha256": "633d40e27ad7af8ebe2b23035a4e5e124a820c258a84132db8d9fa3034b059e9",
+  "raw_sha256": "80629ca378de3b63431d9389963e94ec3d02d6961e0f14ce0c086116c596857e",
+  "expressions": 48037809,
+  "declarations": 151198,
+  "reachable": 149874,
+  "unresolved": []
+}

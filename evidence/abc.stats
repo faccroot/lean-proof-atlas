@@ -1,0 +1,10 @@
+{
+  "export": "project-11/AbcInequalityRationalsProved",
+  "root": "w072955.w765667",
+  "compressed_sha256": "bb2e4ed71c50572e2ea02d0b06533f5767103ce78b1f33e972eb407874f9c4e1",
+  "raw_sha256": "ff171433d3f76546656ddf368168fb4e3dfb924f64850b4b9a9d4ae53bb7b24d",
+  "expressions": 35730400,
+  "declarations": 135570,
+  "reachable": 134221,
+  "unresolved": []
+}
