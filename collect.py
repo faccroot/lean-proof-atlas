@@ -1,4 +1,6 @@
 """Regenerate the provenance tables using two pinned GitHub snapshots as data."""
+if not __debug__:
+    raise RuntimeError('Run without -O to keep the integrity checks enabled')
 from pathlib import Path
 from concurrent.futures import ThreadPoolExecutor
 from collections import Counter

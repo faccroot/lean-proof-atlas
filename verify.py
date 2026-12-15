@@ -1,4 +1,6 @@
 """Validate saved tables, stage totals, SHA-256 and cross-channel conflicts offline."""
+if not __debug__:
+    raise RuntimeError('Run without -O to keep the integrity checks enabled')
 from pathlib import Path
 import json,csv,sys,hashlib,collections,math
 D=Path(sys.argv[1] if len(sys.argv)>1 else 'evidence')

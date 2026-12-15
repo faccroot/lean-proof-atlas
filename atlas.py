@@ -225,7 +225,8 @@ class Atlas:
                 top = max(anchors, key=self.reach)
                 lines += ["", f"Inspect [`{top['public'].split('.')[-1]}`]({top['definition']}) "
                           f"and [its equality to `{top['internal']}`]({top['source']}) in {top['project']}. "
-                          f"The internal name appears in wrappers for {self.reach(top)} statement(s) there."]
+                          f"The internal name appears in wrappers for {self.reach(top)} "
+                          f"{'statement' if self.reach(top) == 1 else 'statements'} there."]
             for path, note in self.annotations:
                 scoped = (note["project"], note["symbol"])
                 if any((r["project"], r["internal"]) == scoped for r in anchors) or note["statement"] == s:

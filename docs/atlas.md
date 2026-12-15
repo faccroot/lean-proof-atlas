@@ -68,7 +68,7 @@ For review work, score a project-qualified symbol by the number of distinct stat
 |---|---|---|
 | project-13 | [`w490576.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityFieldsProved.lean#L24) · `AbcInequalityFields.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityFields.lean#L82) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-13/index.html#AbcInequalityFieldsProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-13/AbcInequalityFields.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-13/AbcInequalityFieldsProved.solution.ndjson.zst) |
 
-Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityFields.lean#L17) and [its equality to `w351061.ht`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityFieldsProved.lean#L9) in project-13. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityFields.lean#L17) and [its equality to `w351061.ht`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityFieldsProved.lean#L9) in project-13. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -82,7 +82,7 @@ Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4f
 |---|---|---|
 | project-11 | [`w072955.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/AbcInequalityRationalsProved.lean#L16) · `AbcInequalityRationals.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/AbcInequalityRationals.lean#L46) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#AbcInequalityRationalsProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-11/AbcInequalityRationals.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-11/AbcInequalityRationalsProved.solution.ndjson.zst) |
 
-Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/AbcInequalityRationals.lean#L28) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/AbcInequalityRationalsProved.lean#L8) in project-11. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/AbcInequalityRationals.lean#L28) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/AbcInequalityRationalsProved.lean#L8) in project-11. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -95,7 +95,7 @@ Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f
 | project-02 | [`w079092.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-02/src/Statements/AbcInequalityRelativeProvedB.lean#L20) · `AbcInequalityRelative.AllDegrees` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-02/src/Statements/AbcInequalityRelative.lean#L67) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-02/index.html#AbcInequalityRelativeProvedB) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-02/AbcInequalityRelativeB.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-02/AbcInequalityRelativeProvedB.solution.ndjson.zst) |
 | project-13 | [`w001493.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityRelativeProvedA.lean#L17) · `AbcInequalityRelative.RelativeForm` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityRelative.lean#L67) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-13/index.html#AbcInequalityRelativeProvedA) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-13/AbcInequalityRelativeA.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-13/AbcInequalityRelativeProvedA.solution.ndjson.zst) |
 
-Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityRelative.lean#L14) and [its equality to `w351061.ht`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityRelativeProvedA.lean#L10) in project-13. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityRelative.lean#L14) and [its equality to `w351061.ht`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-13/src/Statements/AbcInequalityRelativeProvedA.lean#L10) in project-13. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -132,7 +132,7 @@ MIT reports a resource limit in an auxiliary check for 1 of these exports. Both 
 
 MIT reports a resource limit in an auxiliary check for 1 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangConjecture.lean#L13) and [its equality to `w439130.V.w618655.v992012`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangConjectureProvedA.lean#L7) in project-05. The internal name appears in wrappers for 3 statement(s) there.
+Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangConjecture.lean#L13) and [its equality to `w439130.V.w618655.v992012`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangConjectureProvedA.lean#L7) in project-05. The internal name appears in wrappers for 3 statements there.
 
 [Interpretation to test for `w439130.V.w618655.w854558`](../annotations/algebraic.json)
 
@@ -154,7 +154,7 @@ Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c05
 
 MIT reports a resource limit in an auxiliary check for 2 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangHeights.lean#L13) and [its equality to `w439130.V.w618655.v992012`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangHeightsProvedC.lean#L7) in project-05. The internal name appears in wrappers for 3 statement(s) there.
+Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangHeights.lean#L13) and [its equality to `w439130.V.w618655.v992012`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangHeightsProvedC.lean#L7) in project-05. The internal name appears in wrappers for 3 statements there.
 
 [Interpretation to test for `w439130.V.w618655.w854558`](../annotations/algebraic.json)
 
@@ -174,7 +174,7 @@ Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c05
 
 MIT reports a resource limit in an auxiliary check for 1 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/BombieriLangHypersurface.lean#L13) and [its equality to `w439130.V.w618655.v992012`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/BombieriLangHypersurfaceProved.lean#L8) in project-04. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/BombieriLangHypersurface.lean#L13) and [its equality to `w439130.V.w618655.v992012`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/BombieriLangHypersurfaceProved.lean#L8) in project-04. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -188,7 +188,7 @@ Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c05
 
 MIT reports a resource limit in an auxiliary check for 1 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/ClassGroupsAndFields.lean#L14) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/ClassGroupsAndFieldsProved.lean#L6) in project-11. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/ClassGroupsAndFields.lean#L14) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/ClassGroupsAndFieldsProved.lean#L6) in project-11. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -223,7 +223,7 @@ Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f
 | project-05 | [`w601852.w754360`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L211) · `EffectiveFaltingsCosets.CutOutInWeight` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosets.lean#L428) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-05/index.html#EffectiveFaltingsCosetsProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-05/EffectiveFaltingsCosets.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-05/EffectiveFaltingsCosetsProved.solution.ndjson.zst) |
 | project-05 | [`w601852.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L214) · `EffectiveFaltingsCosets.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosets.lean#L428) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-05/index.html#EffectiveFaltingsCosetsProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-05/EffectiveFaltingsCosets.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-05/EffectiveFaltingsCosetsProved.solution.ndjson.zst) |
 
-Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosets.lean#L67) and [its equality to `w439130.V.w618655.v992012`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L19) in project-05. The internal name appears in wrappers for 3 statement(s) there.
+Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosets.lean#L67) and [its equality to `w439130.V.w618655.v992012`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/EffectiveFaltingsCosetsProved.lean#L19) in project-05. The internal name appears in wrappers for 3 statements there.
 
 [Interpretation to test for `w439130.V.w618655.w854558`](../annotations/algebraic.json)
 
@@ -253,7 +253,7 @@ Inspect [`Bounded`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c05
 | project-03 | [`w281325.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellSharpProvedA.lean#L20) · `EffectiveMordellSharp.Special` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellSharp.lean#L121) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#EffectiveMordellSharpProvedA) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-03/EffectiveMordellSharpA.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/EffectiveMordellSharpProvedA.solution.ndjson.zst) |
 | project-06 | [`w638209.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-06/src/Statements/EffectiveMordellSharpProvedB.lean#L21) · `EffectiveMordellSharp.AllDegrees` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-06/src/Statements/EffectiveMordellSharp.lean#L121) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-06/index.html#EffectiveMordellSharpProvedB) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-06/EffectiveMordellSharpB.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-06/EffectiveMordellSharpProvedB.solution.ndjson.zst) |
 
-Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellSharp.lean#L14) and [its equality to `w351061.ht`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellSharpProvedA.lean#L10) in project-03. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellSharp.lean#L14) and [its equality to `w351061.ht`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveMordellSharpProvedA.lean#L10) in project-03. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -265,7 +265,7 @@ Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4f
 |---|---|---|
 | project-03 | [`w893560.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveRidoutProved.lean#L16) · `EffectiveRidout.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveRidout.lean#L50) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#EffectiveRidoutProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-03/EffectiveRidout.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/EffectiveRidoutProved.solution.ndjson.zst) |
 
-Inspect [`coefficientNorm`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveRidout.lean#L16) and [its equality to `w439130.v447140.v804937`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveRidoutProved.lean#L5) in project-03. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`coefficientNorm`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveRidout.lean#L16) and [its equality to `w439130.v447140.v804937`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/EffectiveRidoutProved.lean#L5) in project-03. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -277,7 +277,7 @@ Inspect [`coefficientNorm`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2
 |---|---|---|
 | project-11 | [`w310549.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveRothProved.lean#L12) · `EffectiveRoth.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveRoth.lean#L24) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#EffectiveRothProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-11/EffectiveRoth.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-11/EffectiveRothProved.solution.ndjson.zst) |
 
-Inspect [`rothExplicitThreshold`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveRoth.lean#L12) and [its equality to `w403962.w926509.w943374`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveRothProved.lean#L5) in project-11. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`rothExplicitThreshold`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveRoth.lean#L12) and [its equality to `w403962.w926509.w943374`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveRothProved.lean#L5) in project-11. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -299,7 +299,7 @@ Inspect [`rothExplicitThreshold`](https://github.com/Deicyde/alpoge-dec14/blob/e
 |---|---|---|
 | project-11 | [`w546447.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveSubspaceProved.lean#L20) · `EffectiveSubspace.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveSubspace.lean#L72) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#EffectiveSubspaceProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-11/EffectiveSubspace.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-11/EffectiveSubspaceProved.solution.ndjson.zst) |
 
-Inspect [`infiniteNorm`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveSubspace.lean#L20) and [its equality to `w439130.v447140.v804606.w467041`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveSubspaceProved.lean#L5) in project-11. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`infiniteNorm`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveSubspace.lean#L20) and [its equality to `w439130.v447140.v804606.w467041`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/EffectiveSubspaceProved.lean#L5) in project-11. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -313,7 +313,7 @@ Inspect [`infiniteNorm`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f86
 
 MIT reports a resource limit in an auxiliary check for 1 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/ErdosSzemeredi.lean#L29) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/ErdosSzemerediProved.lean#L8) in project-03. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/ErdosSzemeredi.lean#L29) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/ErdosSzemerediProved.lean#L8) in project-03. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -337,7 +337,7 @@ Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f
 |---|---|---|
 | project-12 | [`w532850.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-12/src/Statements/FourTermEquationProvedA.lean#L16) · `FourTermEquation.Bound` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-12/src/Statements/FourTermEquation.lean#L34) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-12/index.html#FourTermEquationProvedA) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-12/FourTermEquationA.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-12/FourTermEquationProvedA.solution.ndjson.zst) |
 
-Inspect [`count`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-12/src/Statements/FourTermEquation.lean#L14) and [its equality to `w439130.w559789.Field.v655071`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-12/src/Statements/FourTermEquationProvedA.lean#L10) in project-12. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`count`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-12/src/Statements/FourTermEquation.lean#L14) and [its equality to `w439130.w559789.Field.v655071`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-12/src/Statements/FourTermEquationProvedA.lean#L10) in project-12. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -352,7 +352,7 @@ Inspect [`count`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f
 
 MIT reports a resource limit in an auxiliary check for 1 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`constantSizeC`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/FueterPolyaConjecture.lean#L48) and [its equality to `w439130.w949381.w468242`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/FueterPolyaConjectureProvedB.lean#L9) in project-05. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`constantSizeC`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/FueterPolyaConjecture.lean#L48) and [its equality to `w439130.w949381.w468242`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/FueterPolyaConjectureProvedB.lean#L9) in project-05. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -364,7 +364,7 @@ Inspect [`constantSizeC`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8
 |---|---|---|
 | project-03 | [`w223513.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/FueterPolyaExplicitProved.lean#L11) · `FueterPolyaExplicit.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/FueterPolyaExplicit.lean#L16) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#FueterPolyaExplicitProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-03/FueterPolyaExplicit.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/FueterPolyaExplicitProved.solution.ndjson.zst) |
 
-Inspect [`InjectiveFrom`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/FueterPolyaExplicit.lean#L11) and [its equality to `w439130.v648205.w308999.w920831`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/FueterPolyaExplicitProved.lean#L5) in project-03. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`InjectiveFrom`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/FueterPolyaExplicit.lean#L11) and [its equality to `w439130.v648205.w308999.w920831`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/FueterPolyaExplicitProved.lean#L5) in project-03. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -390,7 +390,7 @@ MIT reports a resource limit in an auxiliary check for 1 of these exports. Both 
 
 MIT reports a resource limit in an auxiliary check for 1 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`placeOrder`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/LangSilvermanConjecture.lean#L39) and [its equality to `w439130.w611278.w316878`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/LangSilvermanConjectureProved.lean#L10) in project-01. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`placeOrder`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/LangSilvermanConjecture.lean#L39) and [its equality to `w439130.w611278.w316878`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/LangSilvermanConjectureProved.lean#L10) in project-01. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -402,7 +402,7 @@ Inspect [`placeOrder`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631
 |---|---|---|
 | project-11 | [`w363960.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/MordellPlaneCurvesProved.lean#L16) · `MordellPlaneCurves.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/MordellPlaneCurves.lean#L67) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-11/index.html#MordellPlaneCurvesProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-11/MordellPlaneCurves.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-11/MordellPlaneCurvesProved.solution.ndjson.zst) |
 
-Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/MordellPlaneCurves.lean#L18) and [its equality to `w351061.ht`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/MordellPlaneCurvesProved.lean#L5) in project-11. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/MordellPlaneCurves.lean#L18) and [its equality to `w351061.ht`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-11/src/Statements/MordellPlaneCurvesProved.lean#L5) in project-11. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -415,7 +415,7 @@ Inspect [`absoluteLogHeight`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4f
 | project-07 | [`w364194.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/PolynomialValuesProvedA.lean#L17) · `PolynomialValues.FewValues` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/PolynomialValues.lean#L53) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-07/index.html#PolynomialValuesProvedA) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-07/PolynomialValuesA.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-07/PolynomialValuesProvedA.solution.ndjson.zst) |
 | project-07 | [`w338165.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/PolynomialValuesProvedB.lean#L16) · `PolynomialValues.Sectors` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/PolynomialValues.lean#L53) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-07/index.html#PolynomialValuesProvedB) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-07/PolynomialValuesB.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-07/PolynomialValuesProvedB.solution.ndjson.zst) |
 
-Inspect [`evaluation`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/PolynomialValues.lean#L15) and [its equality to `w439130.v648205.w626428.ev`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/PolynomialValuesProvedA.lean#L10) in project-07. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`evaluation`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/PolynomialValues.lean#L15) and [its equality to `w439130.v648205.w626428.ev`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-07/src/Statements/PolynomialValuesProvedA.lean#L10) in project-07. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -432,7 +432,7 @@ Inspect [`evaluation`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631
 
 MIT reports a resource limit in an auxiliary check for 2 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`StrongUniformity`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/SerreUniformityQuestion.lean#L47) and [its equality to `w882379`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/SerreUniformityQuestionProvedWB.lean#L8) in project-04. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`StrongUniformity`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/SerreUniformityQuestion.lean#L47) and [its equality to `w882379`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/SerreUniformityQuestionProvedWB.lean#L8) in project-04. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -447,7 +447,7 @@ Inspect [`StrongUniformity`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff
 
 MIT reports a resource limit in an auxiliary check for 2 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`IsSmoothForm`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/ShafarevichVarieties.lean#L15) and [its equality to `w341306.w209013`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/ShafarevichVarietiesProvedA.lean#L5) in project-01. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`IsSmoothForm`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/ShafarevichVarieties.lean#L15) and [its equality to `w341306.w209013`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/ShafarevichVarietiesProvedA.lean#L5) in project-01. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -471,7 +471,7 @@ MIT reports a resource limit in an auxiliary check for 1 of these exports. Both 
 |---|---|---|
 | project-03 | [`w888854.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemPositivityProved.lean#L55) · `SkolemPositivity.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemPositivity.lean#L201) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemPositivityProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-03/SkolemPositivity.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/SkolemPositivityProved.solution.ndjson.zst) |
 
-Inspect [`IsLinearRecurrence`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemPositivity.lean#L16) and [its equality to `w439130.v447140.v804606.w806292`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemPositivityProved.lean#L6) in project-03. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`IsLinearRecurrence`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemPositivity.lean#L16) and [its equality to `w439130.v447140.v804606.w806292`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemPositivityProved.lean#L6) in project-03. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -483,7 +483,7 @@ Inspect [`IsLinearRecurrence`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4
 |---|---|---|
 | project-03 | [`w106464.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemProblemProved.lean#L43) · `SkolemProblem.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemProblem.lean#L172) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-03/index.html#SkolemProblemProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-03/SkolemProblem.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-03/SkolemProblemProved.solution.ndjson.zst) |
 
-Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemProblem.lean#L12) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemProblemProved.lean#L10) in project-03. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemProblem.lean#L12) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/SkolemProblemProved.lean#L10) in project-03. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -496,7 +496,7 @@ Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f
 | project-05 | [`w307933.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/SzpiroConjectureProvedA.lean#L40) · `SzpiroConjecture.OverField ∧ SzpiroConjecture.ConstantComputable` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/SzpiroConjecture.lean#L188) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-05/index.html#SzpiroConjectureProvedA) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-05/SzpiroConjectureA.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-05/SzpiroConjectureProvedA.solution.ndjson.zst) |
 | project-10 | [`w266767.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureProvedB.lean#L77) · `SzpiroConjecture.OverRationals` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjecture.lean#L188) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-10/index.html#SzpiroConjectureProvedB) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-10/SzpiroConjectureB.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-10/SzpiroConjectureProvedB.solution.ndjson.zst) |
 
-Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjecture.lean#L11) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureProvedB.lean#L9) in project-10. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjecture.lean#L11) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureProvedB.lean#L9) in project-10. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -509,7 +509,7 @@ Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f
 | project-01 | [`w791800.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/SzpiroConjectureSharpProvedF.lean#L33) · `SzpiroConjectureSharp.OverField` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/SzpiroConjectureSharp.lean#L249) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-01/index.html#SzpiroConjectureSharpProvedF) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-01/SzpiroConjectureSharpF.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-01/SzpiroConjectureSharpProvedF.solution.ndjson.zst) |
 | project-10 | [`w345333.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureSharpProvedQ.lean#L91) · `SzpiroConjectureSharp.OverRationals` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureSharp.lean#L249) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-10/index.html#SzpiroConjectureSharpProvedQ) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-10/SzpiroConjectureSharpQ.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-10/SzpiroConjectureSharpProvedQ.solution.ndjson.zst) |
 
-Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureSharp.lean#L11) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureSharpProvedQ.lean#L9) in project-10. The internal name appears in wrappers for 2 statement(s) there.
+Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureSharp.lean#L11) and [its equality to `w351061.w719260`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-10/src/Statements/SzpiroConjectureSharpProvedQ.lean#L9) in project-10. The internal name appears in wrappers for 2 statements there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -521,7 +521,7 @@ Inspect [`tower`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f
 |---|---|---|
 | project-01 | [`w200431.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/TorsionConjectureProved.lean#L44) · `TorsionConjecture.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/TorsionConjecture.lean#L85) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-01/index.html#TorsionConjectureProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-01/TorsionConjecture.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-01/TorsionConjectureProved.solution.ndjson.zst) |
 
-Inspect [`Algebraic`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/TorsionConjecture.lean#L13) and [its equality to `w630365.v864631`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/TorsionConjectureProved.lean#L9) in project-01. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`Algebraic`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/TorsionConjecture.lean#L13) and [its equality to `w630365.v864631`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-01/src/Statements/TorsionConjectureProved.lean#L9) in project-01. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -535,7 +535,7 @@ Inspect [`Algebraic`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c
 
 MIT reports a resource limit in an auxiliary check for 1 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`Closed`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/UniformBombieriLang.lean#L19) and [its equality to `w848704.v556251`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/UniformBombieriLangProved.lean#L5) in project-04. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`Closed`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/UniformBombieriLang.lean#L19) and [its equality to `w848704.v556251`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-04/src/Statements/UniformBombieriLangProved.lean#L5) in project-04. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -547,7 +547,7 @@ Inspect [`Closed`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051
 |---|---|---|
 | project-08 | [`w958279.w765667`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08/src/Statements/UniformMordellCountProved.lean#L19) · `UniformMordellCount.Statement` | [definition](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08/src/Statements/UniformMordellCount.lean#L70) · [checks](https://math.mit.edu/~drew/alpoge-anon-claude/project-08/index.html#UniformMordellCountProved) · [draft](https://github.com/1337isnot1337/alpoge-lean-deobfuscated/blob/d157fb61c439e5f7b6d1d5a35ec68db50ee1f3a1/EntryPoints/project-08/UniformMordellCount.lean) · [export](https://math.mit.edu/~drew/alpoge-anon-claude/exports/project-08/UniformMordellCountProved.solution.ndjson.zst) |
 
-Inspect [`degreeBound`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08/src/Statements/UniformMordellCount.lean#L19) and [its equality to `w439130.w839823.w565234`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08/src/Statements/UniformMordellCountProved.lean#L12) in project-08. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`degreeBound`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08/src/Statements/UniformMordellCount.lean#L19) and [its equality to `w439130.w839823.w565234`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-08/src/Statements/UniformMordellCountProved.lean#L12) in project-08. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
@@ -562,7 +562,7 @@ Inspect [`degreeBound`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f863
 
 MIT reports a resource limit in an auxiliary check for 1 of these exports. Both listed Lean kernel checks passed.
 
-Inspect [`formsOn`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/UniformMordellCountSharp.lean#L55) and [its equality to `w439130.w285463.w334086`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/UniformMordellCountSharpProvedC.lean#L13) in project-03. The internal name appears in wrappers for 1 statement(s) there.
+Inspect [`formsOn`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/UniformMordellCountSharp.lean#L55) and [its equality to `w439130.w285463.w334086`](https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-03/src/Statements/UniformMordellCountSharpProvedC.lean#L13) in project-03. The internal name appears in wrappers for 1 statement there.
 
 [Back to table](#which-contribution-pays-off)
 
