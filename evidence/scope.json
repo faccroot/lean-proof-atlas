@@ -1,0 +1,68 @@
+{
+  "wrappers": 56,
+  "external_imports": 884,
+  "missing_P": [],
+  "closure_modules": 100208,
+  "closure_masked": 1097069,
+  "occurrences": [
+    [
+      1136211,
+      1097586
+    ]
+  ],
+  "distinct_files": [
+    [
+      39348,
+      399553,
+      385871
+    ]
+  ],
+  "masked": [
+    [
+      323951,
+      338896,
+      308351,
+      224623
+    ]
+  ],
+  "kinds": [
+    [
+      "abbrev",
+      14015,
+      12447
+    ],
+    [
+      "class",
+      368,
+      313
+    ],
+    [
+      "def",
+      221690,
+      210412
+    ],
+    [
+      "inductive",
+      463,
+      431
+    ],
+    [
+      "lemma",
+      82575,
+      79366
+    ],
+    [
+      "structure",
+      14716,
+      14115
+    ],
+    [
+      "theorem",
+      802384,
+      780502
+    ]
+  ],
+  "unique_module_bytes": 39476,
+  "closure_distinct_file_masked": 385398,
+  "unreached_internal_modules": 137
+}

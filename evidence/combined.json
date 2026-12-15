@@ -1,0 +1,29 @@
+{
+  "source": {
+    "left": 24286,
+    "right": 26323,
+    "common_names": 19220,
+    "proposals": 19036,
+    "same": 18985,
+    "precision": 0.997321,
+    "recall": 0.987773,
+    "recovered_by_stage": {
+      "body": 5642,
+      "head": 11757,
+      "both_neighbors": 1390,
+      "wider": 61,
+      "previous": 61,
+      "next": 74
+    }
+  },
+  "additional": 616,
+  "additional_same": 585,
+  "combined_proposals": 20183,
+  "combined_same": 20108,
+  "missed": 170,
+  "residual": {
+    "partner_claimed": 19,
+    "missing_unique_source": 130,
+    "no_selection": 21
+  }
+}

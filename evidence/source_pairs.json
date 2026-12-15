@@ -1,0 +1,107 @@
+[
+  {
+    "left_project": "03",
+    "right_project": "08",
+    "actual": {
+      "left": 78621,
+      "right": 51914,
+      "common_names": 43242,
+      "proposals": 42180,
+      "same": 41862,
+      "precision": 0.992461,
+      "recall": 0.968087,
+      "recovered_by_stage": {
+        "body": 39967,
+        "both_neighbors": 1537,
+        "wider": 358
+      }
+    },
+    "control": {
+      "left": 78621,
+      "right": 51914,
+      "common_names": 43242,
+      "proposals": 40257,
+      "same": 39975,
+      "precision": 0.992995,
+      "recall": 0.924448,
+      "recovered_by_stage": {
+        "body": 39967,
+        "both_neighbors": 1,
+        "previous": 5,
+        "next": 2
+      }
+    }
+  },
+  {
+    "left_project": "01",
+    "right_project": "05",
+    "actual": {
+      "left": 120063,
+      "right": 65129,
+      "common_names": 43549,
+      "proposals": 43928,
+      "same": 41856,
+      "precision": 0.952832,
+      "recall": 0.961124,
+      "recovered_by_stage": {
+        "body": 39478,
+        "head": 228,
+        "both_neighbors": 1695,
+        "wider": 427,
+        "previous": 17,
+        "next": 11
+      }
+    },
+    "control": {
+      "left": 120063,
+      "right": 65129,
+      "common_names": 43549,
+      "proposals": 41587,
+      "same": 39722,
+      "precision": 0.955154,
+      "recall": 0.912122,
+      "recovered_by_stage": {
+        "body": 39478,
+        "head": 228,
+        "previous": 13,
+        "next": 3
+      }
+    }
+  },
+  {
+    "left_project": "11",
+    "right_project": "zeros",
+    "actual": {
+      "left": 41264,
+      "right": 50426,
+      "common_names": 24715,
+      "proposals": 24413,
+      "same": 24284,
+      "precision": 0.994716,
+      "recall": 0.982561,
+      "recovered_by_stage": {
+        "body": 6960,
+        "head": 15193,
+        "both_neighbors": 1872,
+        "wider": 77,
+        "previous": 84,
+        "next": 98
+      }
+    },
+    "control": {
+      "left": 41264,
+      "right": 50426,
+      "common_names": 24715,
+      "proposals": 22294,
+      "same": 22176,
+      "precision": 0.994707,
+      "recall": 0.897269,
+      "recovered_by_stage": {
+        "body": 6960,
+        "head": 15193,
+        "previous": 12,
+        "next": 11
+      }
+    }
+  }
+]

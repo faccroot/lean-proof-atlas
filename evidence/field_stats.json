@@ -1,0 +1,11 @@
+{
+  "left_projections": 1072,
+  "right_projections": 1326,
+  "proposals": 122,
+  "same": 122,
+  "total_proposed": 20305,
+  "total_same": 20230,
+  "remaining": 48,
+  "claimed": 19,
+  "unclaimed": 29
+}
