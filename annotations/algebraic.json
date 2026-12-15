@@ -1,0 +1,9 @@
+{
+  "statement": "BombieriLangConjecture",
+  "project": "project-05",
+  "symbol": "w439130.V.w618655.w854558",
+  "source": "https://github.com/Deicyde/alpoge-dec14/blob/e4d4ff2f8631c051f6ddfc27bb8e47996bd4ff92/Arithmetic/project-05/src/Statements/BombieriLangConjectureProvedA.lean#L9",
+  "interpretation": "AlgOfSize tests a bounded relation on the tuple extended by x. That relation may ignore x.",
+  "alternative": "The witness must have positive degree in the new coordinate.",
+  "test": "Set one old coordinate to zero and g = 1. Its coordinate polynomial vanishes for every x and is independent of x. Inspect the Option-indexed extension for a separate positive-degree guard."
+}

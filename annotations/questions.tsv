@@ -1,0 +1,42 @@
+statement	question
+AbcInequalityFields	Which of the three inequalities can keep the degree fixed, and where does the field discriminant enter the bound?
+AbcInequalityRationals	How do positivity, coprimality and the radical of abc give the usual formulation for arbitrary positive epsilon from the sequence 1/(n+1)?
+AbcInequalityRelative	Which bound uses fixed degree, and what changes between the two explicit slopes in AllDegrees?
+ArtinHolomorphy	Where is existence of Euler factors established, and where does the continuation work for every admissible choice?
+BogomolovMiyaokaYau	Which of the seven conjuncts would a derivation of the surface inequality actually use, and what geometric inputs would it still need?
+BombieriLangConjecture	What extra hyperbolicity assumptions enter when passing from the bound to the finiteness claims?
+BombieriLangHeights	What are the input and output encodings of the algorithm, and how do they relate to the bounds from forms and equations?
+BombieriLangHypersurface	Which size parameters does SizedDataExist supply for the one-hypersurface bound?
+ClassGroupsAndFields	Which parameters enter the fifth and sixth exponentials, and are their hypotheses the same?
+DedekindConjecture	Compare the quotient and compositum identities. Where does the half-plane restriction end and the entire extension begin?
+EffectiveFaltings	Does existence of the bounding function give an evaluation procedure? Which chart data are supplied by AdditionLawsExist?
+EffectiveFaltingsCosets	Does the cut-out weight control the same quantity as the Ackermann bound? Identify each input and output.
+EffectiveMordell	How does the plane genus criterion discharge the hypothesis in JointStatement?
+EffectiveMordellSharp	Separate the smooth plane and superelliptic cases from the number-field Mordell and Siegel conclusions. Which ones require integrality?
+EffectiveRidout	Where does the chosen finite set of primes enter the local product and the explicit threshold?
+EffectiveRoth	For a given integer polynomial and n, how large must the denominator be before the strict approximation bound applies?
+EffectiveShafarevich	What data witness good reduction outside the chosen set, and what size of model follows?
+EffectiveSubspace	How would one pass from a bounded nonzero normal for each point to a single finite list of hyperplanes?
+ErdosSzemeredi	What must be specialized in ThreeSets to recover a one-set sum-product bound, and how does ManyTerms change the constant?
+ExtendedRiemannHypothesis	How does the entire regularization treat the pole at 1? What is needed to extend the bridge beyond fields in Type?
+FourTermEquation	Why are N = 8 and pairwise cancellation excluded, and which configurations does the height bound still cover?
+FueterPolyaConjecture	Which claim concerns integer pairing, which rules out rational pairing, and which yields only rational injectivity?
+FueterPolyaExplicit	Verify the domain and parity of the exponent and the six iterations starting at 421. Does the conclusion require surjectivity?
+HeightConjecture	Where are stability of degree and sharpness of slope used in the semiabelian and dual height bounds?
+LangSilvermanConjecture	Which conclusions need generation in addition to linear independence, and where does the regulator occur?
+MordellPlaneCurves	What normalization converts the maximum of two affine heights into a bound for a chosen curve model?
+PolynomialValues	Which assumptions force degree two for a sector, and which lead only to FewValues?
+SerreUniformityQuestion	For each of the four targets, record the prime cutoff, the determinant condition and when full image follows from containment of SL.
+ShafarevichVarieties	Which rigidity and reduction hypotheses distinguish the general claim from the count for smooth hypersurfaces?
+SharpMordellConjecture	Which base rings occur in Rings, and how do those hypotheses affect use of the sharp inequality?
+SkolemPositivity	For a simple recurrence, which conclusions decide positivity at every index and which allow a finite exceptional prefix?
+SkolemProblem	How do the two integer lists encode a recurrence? Distinguish deciding existence of a zero from computing an explicit periodic description.
+SzpiroConjecture	What computability assertion accompanies OverField, and what minimality hypothesis enters OverRationals?
+SzpiroConjectureSharp	How does the choice of k trade off the prefactor against the exponent in the Tamagawa-product bound?
+TorsionConjecture	Which cardinality bound applies to rational torsion and which uses fixed geometric points? What role does the CM condition play?
+UniformBombieriLang	Which hypotheses give a cardinality bound on the whole set of rational points, and when is only an exceptional set controlled?
+UniformMordellCount	Which curve and field parameters enter degreeBound, and how are rational points represented?
+UniformMordellCountSharp	What does the Count conclusion give without Model, and which parameters are needed for the stronger model bound?
+VojtaConjecture	Compare the quantifier order in the two degree regimes. What can the exceptional locus and constants depend on?
+ZilberPinkConjecture	Which data have to be supplied to the pure and mixed Shimura bounds, and what effectiveness is obtained in each case?
+ZilberPinkHeights	Compare existence of a model with bounds for arbitrary models. Which height estimate survives a change of presentation?

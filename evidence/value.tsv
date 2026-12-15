@@ -1,0 +1,42 @@
+statement	route	projects	wrappers	bindings	upstream_both_pass	other_checker_limits	consumer_runs	parsed	unique	occurrences	extra	extra_unique	shared_symbols	external_bridge	review_question
+AbcInequalityFields	direct	1	1	1	1	0	0	0	7	7	0	0	2		Which of the three inequalities can keep the degree fixed, and where does the field discriminant enter the bound?
+AbcInequalityRationals	direct	1	1	1	1	0	0	1	4	4	0	0	1	abc + two variants	How do positivity, coprimality and the radical of abc give the usual formulation for arbitrary positive epsilon from the sequence 1/(n+1)?
+AbcInequalityRelative	split	2	2	2	2	0	0	0	11	11	11	11	2		Which bound uses fixed degree, and what changes between the two explicit slopes in AllDegrees?
+ArtinHolomorphy	direct	1	1	1	1	0	0	0	0	0	0	0	0		Where is existence of Euler factors established, and where does the continuation work for every admissible choice?
+BogomolovMiyaokaYau	direct	1	1	1	1	1	0	0	0	0	0	0	0		Which of the seven conjuncts would a derivation of the surface inequality actually use, and what geometric inputs would it still need?
+BombieriLangConjecture	split	2	2	2	2	1	0	0	20	20	0	0	5		What extra hyperbolicity assumptions enter when passing from the bound to the finiteness claims?
+BombieriLangHeights	split	3	3	3	3	2	0	0	33	33	0	0	15		What are the input and output encodings of the algorithm, and how do they relate to the bounds from forms and equations?
+BombieriLangHypersurface	direct	1	1	1	1	1	0	0	8	12	0	0	10		Which size parameters does SizedDataExist supply for the one-hypersurface bound?
+ClassGroupsAndFields	direct	1	1	1	1	1	0	0	17	18	0	0	1		Which parameters enter the fifth and sixth exponentials, and are their hypotheses the same?
+DedekindConjecture	local	1	2	2	2	0	0	0	0	0	0	0	0		Compare the quotient and compositum identities. Where does the half-plane restriction end and the entire extension begin?
+EffectiveFaltings	direct	1	1	1	1	0	0	0	0	0	0	0	0		Does existence of the bounding function give an evaluation procedure? Which chart data are supplied by AdditionLawsExist?
+EffectiveFaltingsCosets	direct	1	1	3	1	0	0	0	31	32	16	15	16		Does the cut-out weight control the same quantity as the Ackermann bound? Identify each input and output.
+EffectiveMordell	direct	1	1	2	1	0	0	0	0	0	0	0	0		How does the plane genus criterion discharge the hypothesis in JointStatement?
+EffectiveMordellSharp	split	2	2	2	2	0	0	0	15	15	15	15	0		Separate the smooth plane and superelliptic cases from the number-field Mordell and Siegel conclusions. Which ones require integrality?
+EffectiveRidout	direct	1	1	1	1	0	0	0	4	5	0	0	0		Where does the chosen finite set of primes enter the local product and the explicit threshold?
+EffectiveRoth	direct	1	1	1	1	0	0	0	1	1	0	0	0		For a given integer polynomial and n, how large must the denominator be before the strict approximation bound applies?
+EffectiveShafarevich	direct	1	1	1	1	0	0	0	0	0	0	0	0		What data witness good reduction outside the chosen set, and what size of model follows?
+EffectiveSubspace	direct	1	1	1	1	0	0	0	9	9	0	0	0		How would one pass from a bounded nonzero normal for each point to a single finite list of hyperplanes?
+ErdosSzemeredi	direct	1	1	1	1	1	0	0	6	7	0	0	1		What must be specialized in ThreeSets to recover a one-set sum-product bound, and how does ManyTerms change the constant?
+ExtendedRiemannHypothesis	direct	1	1	1	1	0	0	1	0	0	0	0	0	ERH for K : Type	How does the entire regularization treat the pole at 1? What is needed to extend the bridge beyond fields in Type?
+FourTermEquation	local	1	1	1	1	0	0	0	3	3	3	3	0		Why are N = 8 and pairwise cancellation excluded, and which configurations does the height bound still cover?
+FueterPolyaConjecture	split	2	2	2	2	1	0	0	64	64	56	56	15		Which claim concerns integer pairing, which rules out rational pairing, and which yields only rational injectivity?
+FueterPolyaExplicit	direct	1	1	1	1	0	0	0	1	1	0	0	0		Verify the domain and parity of the exponent and the six iterations starting at 421. Does the conclusion require surjectivity?
+HeightConjecture	direct	1	1	1	1	1	0	0	0	0	0	0	0		Where are stability of degree and sharpness of slope used in the semiabelian and dual height bounds?
+LangSilvermanConjecture	direct	1	1	1	1	1	0	0	13	13	0	0	0		Which conclusions need generation in addition to linear independence, and where does the regulator occur?
+MordellPlaneCurves	direct	1	1	1	1	0	0	0	5	5	0	0	0		What normalization converts the maximum of two affine heights into a bound for a chosen curve model?
+PolynomialValues	local	1	2	2	2	0	0	0	7	7	7	7	2		Which assumptions force degree two for a sector, and which lead only to FewValues?
+SerreUniformityQuestion	split	4	4	4	4	2	0	0	8	8	3	3	0		For each of the four targets, record the prime cutoff, the determinant condition and when full image follows from containment of SL.
+ShafarevichVarieties	local	1	2	2	2	2	0	0	21	21	0	0	0		Which rigidity and reduction hypotheses distinguish the general claim from the count for smooth hypersurfaces?
+SharpMordellConjecture	direct	1	1	1	1	1	0	0	0	0	0	0	0		Which base rings occur in Rings, and how do those hypotheses affect use of the sharp inequality?
+SkolemPositivity	direct	1	1	1	1	0	0	0	33	34	0	0	7		For a simple recurrence, which conclusions decide positivity at every index and which allow a finite exceptional prefix?
+SkolemProblem	direct	1	1	1	1	0	0	0	20	21	0	0	8		How do the two integer lists encode a recurrence? Distinguish deciding existence of a zero from computing an explicit periodic description.
+SzpiroConjecture	split	2	2	2	2	0	0	0	21	26	10	7	13		What computability assertion accompanies OverField, and what minimality hypothesis enters OverRationals?
+SzpiroConjectureSharp	split	2	2	2	2	0	0	0	30	32	16	14	13		How does the choice of k trade off the prefactor against the exponent in the Tamagawa-product bound?
+TorsionConjecture	direct	1	1	1	1	0	0	0	3	6	0	0	0		Which cardinality bound applies to rational torsion and which uses fixed geometric points? What role does the CM condition play?
+UniformBombieriLang	direct	1	1	1	1	1	0	0	11	11	0	0	0		Which hypotheses give a cardinality bound on the whole set of rational points, and when is only an exceptional set controlled?
+UniformMordellCount	direct	1	1	1	1	0	0	0	1	1	1	1	0		Which curve and field parameters enter degreeBound, and how are rational points represented?
+UniformMordellCountSharp	split	2	2	2	2	1	0	0	10	10	0	0	0		What does the Count conclusion give without Model, and which parameters are needed for the stronger model bound?
+VojtaConjecture	direct	1	1	1	1	1	0	0	0	0	0	0	0		Compare the quantifier order in the two degree regimes. What can the exceptional locus and constants depend on?
+ZilberPinkConjecture	direct	1	1	1	1	0	0	0	0	0	0	0	0		Which data have to be supplied to the pure and mixed Shimura bounds, and what effectiveness is obtained in each case?
+ZilberPinkHeights	direct	1	1	1	1	0	0	0	0	0	0	0	0		Compare existence of a model with bounds for arbitrary models. Which height estimate survives a change of presentation?

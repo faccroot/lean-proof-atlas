@@ -7,3 +7,5 @@ __pycache__/
 *.tar.gz
 fresh-run/
 Zator_Lean_Explorer.html
+probes/
+/entropy.json
